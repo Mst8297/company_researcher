@@ -35,20 +35,28 @@ Backend flow:
 5. Return structured JSON
 
 Main files:
+
 backend/app/routers/research.py
+
 backend/app/services/wikipedia.py
+
 backend/app/services/openai_client.py
+
 
 ## 🛠️ Setup
 
 ### Backend
 cd backend
+
 pip install -r requirements.txt
+
 uvicorn app.main:app --reload
 
 ### Frontend
 cd frontend
+
 npm install
+
 npm start
 
 Set EXPO_PUBLIC_API_URL in your environment.
