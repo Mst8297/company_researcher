@@ -36,11 +36,9 @@ Backend flow:
 
 Main files:
 
-backend/app/routers/research.py
-
-backend/app/services/wikipedia.py
-
-backend/app/services/openai_client.py
+backend/app/routers/research.py  
+backend/app/services/wikipedia.py  
+backend/app/services/openai_client.py  
 
 
 ## 🛠️ Setup
@@ -48,16 +46,13 @@ backend/app/services/openai_client.py
 ### Backend
 cd backend
 
-pip install -r requirements.txt
-
-uvicorn app.main:app --reload
+pip install -r requirements.txt  
+uvicorn app.main:app --reload  
 
 ### Frontend
-cd frontend
-
-npm install
-
-npm start
+cd frontend  
+npm install  
+npm start  
 
 Set EXPO_PUBLIC_API_URL in your environment.
 
